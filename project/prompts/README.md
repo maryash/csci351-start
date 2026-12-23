@@ -1,0 +1,1 @@
+Every prompt goes here before it is sent: `storage_1.txt`, `storage_2.txt`, and so on, named after the part it is for. At the end of a session with Pi, `/export prompts/storage.html` saves the whole conversation.
