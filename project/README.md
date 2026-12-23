@@ -11,5 +11,5 @@
 **How to run its tests:**
 
 ```
-python3 -m pytest
+uv run pytest
 ```
