@@ -4,13 +4,13 @@ Everything I make in this course lives here, from the first week to the last. Th
 
 | Folder or file | What it holds |
 |---|---|
-| `week1`, `week3`, ... | The studio. `python3 get_week.py 3` brings week 3. |
+| `week1`, `week3`, ... | The studio. `uv run get_week.py 3` brings week 3. |
 | `exercise_1` to `exercise_6` | One folder for each weekly exercise |
 | `project` | One program that grows all semester: files, then a database, then a server |
 | `log.md` | What the assistants did, and what I did about it. One line on the same day. |
 | `check_setup.py` | Tells me whether my laptop is ready |
 
-On Windows, type `py` where you see `python3`.
+Every program starts with `uv run`: `uv run hello.py`, `uv run pytest`. The files `pyproject.toml` and `uv.lock` tell uv what to bring; `AGENTS.md` tells the assistant the same.
 
 ## Every time I stop working
 

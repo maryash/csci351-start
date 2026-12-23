@@ -1,4 +1,4 @@
-"""Is this laptop ready for CSCI 351?   python3 check_setup.py
+"""Is this laptop ready for CSCI 351?   uv run check_setup.py
 
 It looks, and changes nothing except setup_report.txt.
 """
@@ -34,7 +34,7 @@ def numbers(text: str | None) -> tuple[int, ...]:
 
 def python():
     now = platform.python_version()
-    return sys.version_info >= (3, 12), f"Python {now}", "Step 1 of the guide: you need 3.12 or higher"
+    return sys.version_info >= (3, 12), f"Python {now}", "Step 8 of the guide: start me with uv run check_setup.py"
 
 
 def packages():
@@ -44,7 +44,7 @@ def packages():
             importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
             missing.append(name)
-    return not missing, "pytest, Flask and waitress", f"Step 8: {', '.join(missing)} missing"
+    return not missing, "pytest, Flask and waitress", "Step 8: start me with uv run check_setup.py, inside your home"
 
 
 def git():

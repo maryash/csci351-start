@@ -1,4 +1,4 @@
-"""Bring the studio files of one week into this folder.   python3 get_week.py 3
+"""Bring the studio files of one week into this folder.   uv run get_week.py 3
 
 It never replaces a file that you already have.
 """
@@ -44,7 +44,7 @@ def unpack(archive: Path, week: int) -> tuple[list[str], list[str]]:
 
 def main() -> None:
     if len(sys.argv) != 2 or not sys.argv[1].isdigit() or not 1 <= int(sys.argv[1]) <= 14:
-        sys.exit("Which week? As in:   python3 get_week.py 3")
+        sys.exit("Which week? As in:   uv run get_week.py 3")
     week = int(sys.argv[1])
     if week in WITHOUT_FILES:
         sys.exit(f"Week {week} needs no files. Paper is enough.")
