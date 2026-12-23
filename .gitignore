@@ -1,0 +1,14 @@
+# what Python and the computer leave behind
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db
+
+# data stay at home; so do keys
+*.db
+.env
+*.key
+
+# week 8 has a history of its own
+/week8/
